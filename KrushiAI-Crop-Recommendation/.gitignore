@@ -1,18 +1,13 @@
-# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Virtual environments
+*.so
+*.pkl
 .venv/
 venv/
-ENV/
-
-# Distribution / packaging
-build/
-dist/
+.env
 *.egg-info/
-
-# OS files
-.DS_Store
-Thumbs.db
+dist/
+build/
+.ipynb_checkpoints/
+*.log

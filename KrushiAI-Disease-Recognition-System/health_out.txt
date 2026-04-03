@@ -1,0 +1,49 @@
+2026-03-30 22:36:45,570 - INFO - Starting KrushiAI Health Check...
+2026-03-30 22:36:45,570 - INFO - 
+--- Python Version Check ---
+2026-03-30 22:36:45,570 - INFO - Python version: 3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]
+2026-03-30 22:36:45,570 - INFO - ✓ Python Version - PASSED
+2026-03-30 22:36:45,570 - INFO - 
+--- Required Packages Check ---
+2026-03-30 22:36:46,284 - INFO - ✓ streamlit - Available
+2026-03-30 22:36:46,370 - INFO - ✓ numpy - Available
+2026-03-30 22:36:46,789 - INFO - ✓ pandas - Available
+2026-03-30 22:36:46,944 - INFO - ✓ matplotlib - Available
+2026-03-30 22:36:47,989 - INFO - ✓ seaborn - Available
+2026-03-30 22:36:47,990 - ERROR - ✗ scikit-learn - Missing: No module named 'scikit-learn'
+2026-03-30 22:36:47,990 - ERROR - ✗ tensorflow - Missing: No module named 'tensorflow'
+2026-03-30 22:36:47,990 - INFO - ✓ PIL - Available
+2026-03-30 22:36:47,990 - INFO - ✓ plotly - Available
+2026-03-30 22:36:48.241 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-03-30 22:36:48,241 - INFO - ✓ streamlit_option_menu - Available
+2026-03-30 22:36:48,242 - ERROR - ✗ cv2 - Missing: No module named 'cv2'
+2026-03-30 22:36:48,242 - ERROR - ✗ Required Packages - FAILED
+2026-03-30 22:36:48,242 - INFO - 
+--- Model Files Check ---
+2026-03-30 22:36:48,242 - INFO - ✓ trained_plant_disease_model.keras - Found
+2026-03-30 22:36:48,242 - INFO - ✓ training_hist.json - Found
+2026-03-30 22:36:48,242 - INFO - ✓ utils.py - Found
+2026-03-30 22:36:48,242 - INFO - ✓ disease_info.py - Found
+2026-03-30 22:36:48,242 - INFO - ✓ Model Files - PASSED
+2026-03-30 22:36:48,242 - INFO - 
+--- TensorFlow Check ---
+2026-03-30 22:36:48,242 - ERROR - TensorFlow issue: No module named 'tensorflow'
+2026-03-30 22:36:48,242 - ERROR - ✗ TensorFlow - FAILED
+2026-03-30 22:36:48,242 - INFO - 
+--- Model Loading Check ---
+2026-03-30 22:36:48,242 - ERROR - Model loading failed: No module named 'tensorflow'
+2026-03-30 22:36:48,242 - ERROR - ✗ Model Loading - FAILED
+2026-03-30 22:36:48,242 - INFO - 
+--- Streamlit Config Check ---
+2026-03-30 22:36:48,242 - INFO - ✓ Streamlit config found
+2026-03-30 22:36:48,243 - INFO - ✓ Streamlit config valid
+2026-03-30 22:36:48,243 - INFO - ✓ Streamlit Config - PASSED
+2026-03-30 22:36:48,243 - INFO - 
+==================================================
+2026-03-30 22:36:48,243 - INFO - HEALTH CHECK SUMMARY
+2026-03-30 22:36:48,243 - INFO - ==================================================
+2026-03-30 22:36:48,243 - ERROR - ✗ 3 checks failed:
+2026-03-30 22:36:48,243 - ERROR -   - Required Packages
+2026-03-30 22:36:48,243 - ERROR -   - TensorFlow
+2026-03-30 22:36:48,243 - ERROR -   - Model Loading
+2026-03-30 22:36:48,243 - INFO - Please fix these issues before deployment.
