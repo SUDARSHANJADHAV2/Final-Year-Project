@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KrushiAI - Crop Recommendation</title>
+    <!-- Global site styles -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Page-specific styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <h1>KrushiAI</h1>
+      </div>
+
+      <nav class="navbar">
+        <a href="https://aifarmerassistant-krushiai.netlify.app/">Home</a>
+        <a href="https://aifarmerassistant-krushiai.netlify.app/">Features</a>
+        <a href="https://aifarmerassistant-krushiai.netlify.app/">About</a>
+        <a href="https://aifarmerassistant-krushiai.netlify.app/">Contact</a>
+        <a href="https://aifarmerassistant-krushiai.netlify.app/guide/">Guide</a>
+        <a href="https://aifarmerassistant-krushiai.netlify.app/explore/" class="btn">EXPLORE NOW</a>
+      </nav>
+
+      <div class="fas fa-bars" id="menu-btn"></div>
+    </header>
+
+    <!-- Page content -->
+    <main class="crop-page">
+      <div class="container">
+        <h1>KrushiAI: Smart Crop Recommendation</h1>
+        <form id="recommendation-form">
+            <div class="form-columns">
+                <div class="form-column">
+                    <h2>Soil Parameters</h2>
+                    <label for="nitrogen">Nitrogen (kg/ha)</label>
+                    <input type="number" id="nitrogen" name="nitrogen" min="0" max="140" step="1" value="50" required>
+
+                    <label for="phosphorus">Phosphorus (kg/ha)</label>
+                    <input type="number" id="phosphorus" name="phosphorus" min="0" max="145" step="1" value="50" required>
+
+                    <label for="potassium">Potassium (kg/ha)</label>
+                    <input type="number" id="potassium" name="potassium" min="0" max="205" step="1" value="50" required>
+
+                    <label for="ph">pH Level</label>
+                    <input type="number" id="ph" name="ph" min="0" max="14" step="0.1" value="6.5" required>
+                </div>
+                <div class="form-column">
+                    <h2>Climate Parameters</h2>
+                    <label for="temperature">Temperature (°C)</label>
+                    <input type="number" id="temperature" name="temperature" min="0" max="51" step="0.1" value="25" required>
+
+                    <label for="humidity">Humidity (%)</label>
+                    <input type="number" id="humidity" name="humidity" min="0" max="100" step="0.1" value="60" required>
+
+                    <label for="rainfall">Rainfall (mm)</label>
+                    <input type="number" id="rainfall" name="rainfall" min="0" max="500" step="0.1" value="100" required>
+                </div>
+            </div>
+            <button type="submit">Get Recommendation</button>
+        </form>
+        <div id="results-container" class="results-container">
+            <h2>Recommendation</h2>
+            <div id="prediction-result" class="prediction-result"></div>
+            <div id="crop-info" class="crop-info"></div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <section class="footer" id="footer">
+      <div class="box-container">
+        <div class="box">
+          <h3>quick links</h3>
+          <a href="../index.html"><i class="fas fa-chevron-right"></i>home</a>
+          <a href="../index.html"><i class="fas fa-chevron-right"></i>features</a>
+          <a href="../guide/index.html"><i class="fas fa-chevron-right"></i>guide</a>
+        </div>
+
+        <div class="box">
+          <h3>farming tools</h3>
+          <a href="#"><i class="fas fa-chevron-right"></i>crop recommendations</a>
+          <a href="https://aifarmerassistant-krushiai.netlify.app/krushiai-disease-recognition-system/frontend/" target="_blank"><i class="fas fa-chevron-right"></i>disease detection</a>
+          <a href="https://openweathermap.org" target="_blank"><i class="fas fa-chevron-right"></i>weather forecast</a>
+        </div>
+
+        <div class="box">
+          <h3>helpful resources</h3>
+          <a href="#"><i class="fas fa-chevron-right"></i> FAQs</a>
+          <a href="#"><i class="fas fa-chevron-right"></i> User Guides</a>
+          <a href="#"><i class="fas fa-chevron-right"></i> Support Center</a>
+        </div>
+
+        <div class="box">
+          <h3>stay connected</h3>
+          <a href="#"><i class="fas fa-chevron-right"></i> Future Updates</a>
+          <a href="#"><i class="fas fa-chevron-right"></i> Community Forum</a>
+          <a href="#"><i class="fas fa-chevron-right"></i> Newsletter</a>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+      
+      <div class="credit">
+        © Copyright 2025 – All Rights Reserved
+        <a href="#" target="_blank"><span>Team KrushiAI</span></a>
+      </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
